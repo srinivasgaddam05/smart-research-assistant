@@ -1,0 +1,36 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python-version
+
+# env / secrets
+.env
+.env.* 
+secrets.json
+
+# Node
+node_modules/
+dist/
+build/
+.vite
+
+# VSCode
+.vscode/
+
+# mac / windows
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+
+# generated files
+/extracted_texts/
+/uploads/
+*.sqlite3
+
+# OS-specific
+*.swp
