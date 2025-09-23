@@ -124,12 +124,14 @@ This project combines a **modern UI**, **semantic search**, and **LLM reasoning*
 ```bash
 git clone https://github.com/srinivasgaddam05/smart-research-assistant.git
 cd smart-research-assistant
+
+---
 ###2️⃣ Setup Backend
 cd backend
 python -m venv venv
 venv\Scripts\activate   # (Windows)
 pip install -r ../requirements.txt
-
+---
 ###Create a .env file inside backend/:
 OPENAI_API_KEY=your_openai_api_key_here
 Run backend:
@@ -140,7 +142,7 @@ cd frontend/vite-project
 npm install
 npm run dev
 Frontend runs at 👉 http://localhost:5173
-
+---
 ###4️⃣ Usage
 
 Open http://localhost:5173 in your browser
@@ -156,7 +158,7 @@ Ask questions like:
 "Summarize the key points from page 5."
 
 Get AI answers with page references```
-
+---
 ##**✨ Features**
 
 📂 Upload PDFs → Supports large documents
