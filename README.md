@@ -124,24 +124,24 @@ This project combines a **modern UI**, **semantic search**, and **LLM reasoning*
 ```bash
 git clone https://github.com/srinivasgaddam05/smart-research-assistant.git
 cd smart-research-assistant
-**###2️⃣ Setup Backend**
+###2️⃣ Setup Backend
 cd backend
 python -m venv venv
 venv\Scripts\activate   # (Windows)
 pip install -r ../requirements.txt
 
-**Create a .env file inside backend/:**
+###Create a .env file inside backend/:
 OPENAI_API_KEY=your_openai_api_key_here
 Run backend:
 python -m uvicorn main:app --reload
 Backend runs at 👉 http://127.0.0.1:8000
-**3️⃣ Setup Frontend**
+###3️⃣ Setup Frontend
 cd frontend/vite-project
 npm install
 npm run dev
 Frontend runs at 👉 http://localhost:5173
 
-**4️⃣ Usage**
+###4️⃣ Usage
 
 Open http://localhost:5173 in your browser
 
@@ -157,7 +157,7 @@ Ask questions like:
 
 Get AI answers with page references```
 
-**✨ Features**
+##**✨ Features**
 
 📂 Upload PDFs → Supports large documents
 
@@ -171,7 +171,7 @@ Get AI answers with page references```
 
 🎨 Modern UI → Built with React + Tailwind
 
-**💡 Future Enhancements**
+##**💡 Future Enhancements**
 
 📚 Multi-PDF cross-document Q&A
 
@@ -181,7 +181,7 @@ Get AI answers with page references```
 
 ☁️ Cloud deployment (Azure/AWS)
 
-**🛠️ Challenges Faced**
+##**🛠️ Challenges Faced**
 
 OpenAI quota & billing issues
 
@@ -191,6 +191,6 @@ Designing advanced chunking & retrieval
 
 Building modern UI under time pressure
 
-**👥 Author:**
+##**👥 Author:**
 
 Srinivas Gaddam – AI/ML & Backend
