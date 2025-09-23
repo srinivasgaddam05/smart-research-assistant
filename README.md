@@ -5,6 +5,77 @@
 
 ---
 
+## 📊 Project Screenshots
+
+### 🔹 Frontend – User Interface Flow
+
+#### 1. Full Interface
+![Frontend Interface](docs/screenshots/frontend-interface.png)  
+*Smart Research Assistant main interface showing upload and chat sections.*
+
+---
+
+#### 2. File Chosen
+![File Chosen](docs/screenshots/frontend-file-chosen.png)  
+*User selects a PDF file; filename is displayed next to the upload button.*
+
+---
+
+#### 3. Upload Success
+![Upload Success](docs/screenshots/frontend-upload-success.png)  
+*Localhost popup confirms the file was uploaded and processed successfully.*
+
+---
+
+#### 4. Question Input
+![Question Box](docs/screenshots/frontend-question-box.png)  
+*Chat input box where the user enters a query.*
+
+---
+
+#### 5. Answer Output
+![Answer Output](docs/screenshots/frontend-answer-output.png)  
+*Output screen showing user question and AI-generated answer with citations.*
+
+---
+
+### 🔹 Backend – API & Processing Flow
+
+#### 1. Upload Interface (PaperTextOCR)
+![Upload Interface](docs/screenshots/upload_interface_papertextocr.png)  
+*Swagger UI interface for uploading a PDF file to the `/upload` endpoint using POST.*
+
+---
+
+#### 2. Upload Response (PaperTextOCR)
+![Upload Response – PaperTextOCR](docs/screenshots/upload_response_papertextocr.png)  
+*Successful response confirming PaperTextOCR.pdf was processed and indexed.*
+
+---
+
+#### 3. Upload Response (ProjectTextDoc)
+![Upload Response – ProjectTextDoc](docs/screenshots/upload_response_projecttextdoc.png)  
+*API response confirming ProjectTextDoc.pdf was indexed and split into chunks.*
+
+---
+
+#### 4. Response Schema & Endpoints
+![Response Schema](docs/screenshots/response_schema_and_endpoints.png)  
+*Example success/validation error schemas and available endpoints (`/search/` and `/ask/`).*
+
+---
+
+#### 5. Ask Endpoint Query
+![Ask Endpoint](docs/screenshots/ask_endpoint_query_input.png)  
+*Swagger UI for `/ask/` endpoint, showing query input parameters and curl preview.*
+
+---
+
+#### 6. Validation Error Example
+![Validation Error](docs/screenshots/validation_error_training_missing.png)  
+*Example 422 validation error showing missing field with JSON structure.*
+
+
 ## 🌟 Overview
 Long PDFs are painful to read. Important insights are buried across hundreds of pages.  
 **Smart Research Assistant** makes this simple:
