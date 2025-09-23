@@ -19,14 +19,14 @@ This project combines a **modern UI**, **semantic search**, and **LLM reasoning*
 
 ## 🏗️ Architecture
 
-📂 PDF Upload
-⬇️
-🛠️ Backend (FastAPI)
-⬇️
-🔎 FAISS Vector DB + Sentence Transformers
-⬇️
-🤖 LLMs (OpenAI GPT / HuggingFace fallback)
-⬇️
+📂 PDF Upload  
+⬇️  
+🛠️ Backend (FastAPI)  
+⬇️  
+🔎 FAISS Vector DB + Sentence Transformers  
+⬇️  
+🤖 LLMs (OpenAI GPT / HuggingFace fallback)  
+⬇️  
 💬 Frontend (React + Tailwind)
 
 ---
