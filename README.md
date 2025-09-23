@@ -155,7 +155,7 @@ Ask questions like:
 
 "Summarize the key points from page 5."
 
-Get AI answers with page references
+Get AI answers with page references```
 
 **✨ Features**
 
