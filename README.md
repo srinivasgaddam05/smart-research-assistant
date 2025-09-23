@@ -4,6 +4,17 @@
 > Built for **HackWithHyderabad | Microsoft Workshop**  
 
 ---
+## 🌟 Overview
+Long PDFs are painful to read. Important insights are buried across hundreds of pages.  
+**Smart Research Assistant** makes this simple:
+- 📂 Upload any PDF
+- 💬 Ask questions in natural language
+- 📖 Get instant answers **with page-level citations**
+- 🧠 Reliable dual setup → **OpenAI GPT (primary)** + **HuggingFace fallback**
+
+This project combines a **modern UI**, **semantic search**, and **LLM reasoning** to let you *chat with your documents*.
+
+---
 
 ## 📊 Project Screenshots
 
@@ -76,17 +87,7 @@
 *Example 422 validation error showing missing field with JSON structure.*
 
 
-## 🌟 Overview
-Long PDFs are painful to read. Important insights are buried across hundreds of pages.  
-**Smart Research Assistant** makes this simple:
-- 📂 Upload any PDF
-- 💬 Ask questions in natural language
-- 📖 Get instant answers **with page-level citations**
-- 🧠 Reliable dual setup → **OpenAI GPT (primary)** + **HuggingFace fallback**
 
-This project combines a **modern UI**, **semantic search**, and **LLM reasoning** to let you *chat with your documents*.
-
----
 
 ## 🏗️ Architecture
 
